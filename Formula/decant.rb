@@ -5,23 +5,23 @@ class Decant < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dosu-ai/decant/releases/download/v0.18.0/decant-darwin-arm64.tar.gz"
-      sha256 "76d64c2609dc479dc224f6b22c249bb360aa3e0f828b97e6293ac58670dd828f"
+      url "https://github.com/dosu-ai/decant/releases/download/v0.19.0/decant-darwin-arm64.tar.gz"
+      sha256 "4c973de5396e431e6a01f3712e614e0640b4e88567a5293f11a86092d2de6967"
     end
     on_intel do
-      url "https://github.com/dosu-ai/decant/releases/download/v0.18.0/decant-darwin-x64.tar.gz"
-      sha256 "2821f2c3731419ddf463c663dda8c16e2c5526ca87363635417f812f6c93673e"
+      url "https://github.com/dosu-ai/decant/releases/download/v0.19.0/decant-darwin-x64.tar.gz"
+      sha256 "bc1fe887b265a34df8c4812387c129e1602f326576525176e0fc7a0395d3f3a3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dosu-ai/decant/releases/download/v0.18.0/decant-linux-arm64.tar.gz"
-      sha256 "0b856c3acd54ed56a78697bbeae70d0141ea40c338ccb42fb38c9f4639c6fdeb"
+      url "https://github.com/dosu-ai/decant/releases/download/v0.19.0/decant-linux-arm64.tar.gz"
+      sha256 "8435cdb113456ba934d7748ccd9647341e12bf7b3634bd40b958c8468802af13"
     end
     on_intel do
-      url "https://github.com/dosu-ai/decant/releases/download/v0.18.0/decant-linux-x64.tar.gz"
-      sha256 "b5d547e0b4fbbfae3fc7e2633cba20c97c34ebf0be5d183e86a84a1f602c538d"
+      url "https://github.com/dosu-ai/decant/releases/download/v0.19.0/decant-linux-x64.tar.gz"
+      sha256 "13c5ddaaf0c9df2f1115c4d7a9f45d3b8a5ef3016481cd61b90463d68e9d3a74"
     end
   end
 
