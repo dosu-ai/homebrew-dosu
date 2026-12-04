@@ -2,7 +2,7 @@
 # frozen_string_literal: true
 
 class Dosu < Formula
-  DOSU_VERSION = "0.70.0"
+  DOSU_VERSION = "0.70.1"
 
   desc "CLI tool for Dosu"
   homepage "https://github.com/dosu-ai/dosu-cli"
@@ -10,22 +10,22 @@ class Dosu < Formula
   on_macos do
     on_intel do
       url "https://github.com/dosu-ai/dosu-cli/releases/download/v#{DOSU_VERSION}/dosu-darwin-x64-homebrew.tar.gz"
-      sha256 "cf838bb8229fbf2f7c1dee3701f9c54e00fca1c7a21344cc1a6f09d86f25368e"
+      sha256 "60770ad1e6d2388ec74c5738f26a8440fac6b4a071fed975ee84992085e7db15"
     end
     on_arm do
       url "https://github.com/dosu-ai/dosu-cli/releases/download/v#{DOSU_VERSION}/dosu-darwin-arm64-homebrew.tar.gz"
-      sha256 "93f3bbbead1ea4cc35554fd149e8a6f60edf060ffaeb2aa82e9d89096efef98c"
+      sha256 "079308763f800d5870af2b8838754f6d2a23af31d4b9d9f315ed3cf663eaedec"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/dosu-ai/dosu-cli/releases/download/v#{DOSU_VERSION}/dosu-linux-x64-homebrew.tar.gz"
-      sha256 "6d98e7e43e8b08c67bc170bfe2dd8f6ff92aa982987e385c5da2b3394c3fcc83"
+      sha256 "f670f0fd057444b144b47b0d3102bc14eedfb0203a18ca0784fa68d31a070140"
     end
     on_arm do
       url "https://github.com/dosu-ai/dosu-cli/releases/download/v#{DOSU_VERSION}/dosu-linux-arm64-homebrew.tar.gz"
-      sha256 "9daf0370ce658a63107d4afb583f2b0598506e82483afffa3a987ad206101095"
+      sha256 "161e929a84775b0fca32e70b59f973481edf06792c9fe4ccea68b7011a9e2197"
     end
   end
 
